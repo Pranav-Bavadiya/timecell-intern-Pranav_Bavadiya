@@ -211,7 +211,7 @@ python -m tasks.task2.main
 
 ### Task 3
 ```bash
-python -m tasks.task3.main --provider gemini --tone expert --debug-critic
+python -m tasks.task3.main --provider gemini --tone expert
 ```
 
 ### Task 4
@@ -231,6 +231,7 @@ I followed a structured approach:
 
 #### 1. Concept Understanding
 Used ChatGPT to deeply understand:
+Link of chat -> https://chatgpt.com/g/g-p-69f200abb9888191ac9c18955cf134d8-timecell-assessment/project
 - Each task requirement
 - Edge cases
 - Expected output quality
